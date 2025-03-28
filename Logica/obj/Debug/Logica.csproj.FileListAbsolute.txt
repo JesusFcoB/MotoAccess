@@ -1,0 +1,6 @@
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\bin\Debug\Logica.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\bin\Debug\Logica.pdb
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\obj\Debug\Logica.csproj.AssemblyReference.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\obj\Debug\Logica.csproj.CoreCompileInputs.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\obj\Debug\Logica.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Logica\obj\Debug\Logica.pdb

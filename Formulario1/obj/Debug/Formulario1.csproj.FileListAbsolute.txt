@@ -1,0 +1,13 @@
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.exe.config
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.exe
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.pdb
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.AssemblyReference.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.frmLogin.resources
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.Properties.Resources.resources
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.GenerateResource.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.CoreCompileInputs.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.exe
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.pdb
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Logica.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Logica.pdb
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formular.1075526A.Up2Date
