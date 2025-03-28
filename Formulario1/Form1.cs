@@ -91,5 +91,34 @@ namespace Formulario1
         {
             login.textBoxEvent.textKeyPress(e);
         }
+
+        private void gbxImg_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblSalir_MouseClick(object sender, MouseEventArgs e)
+        {
+            this.Close();
+        }
+
+        private void lblSalir_MouseEnter(object sender, EventArgs e)
+        {
+            this.Cursor = Cursors.Hand;
+            this.lblSalir.BackColor = Color.FromArgb(255, 49, 49);
+            this.lblSalir.ForeColor = Color.FromArgb(250, 249, 248);
+        }
+
+        private void lblSalir_MouseLeave(object sender, EventArgs e)
+        {
+            this.Cursor = Cursors.Default;
+            this.lblSalir.BackColor = Color.FromArgb(250, 249, 248);
+            this.lblSalir.ForeColor = Color.FromArgb(255, 49, 49);
+        }
+
+        private void lblBienvenida_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
