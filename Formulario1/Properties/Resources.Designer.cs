@@ -83,6 +83,16 @@ namespace Formulario1.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap borde_normal1 {
+            get {
+                object obj = ResourceManager.GetObject("borde-normal1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap motosonora {
             get {
                 object obj = ResourceManager.GetObject("motosonora", resourceCulture);

@@ -30,17 +30,16 @@
         {
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.txtContraseña = new System.Windows.Forms.TextBox();
-            this.lblEmail = new System.Windows.Forms.Label();
             this.lblContraseña = new System.Windows.Forms.Label();
             this.btnIniciar = new System.Windows.Forms.Button();
             this.lblRecuperar = new System.Windows.Forms.LinkLabel();
             this.gbxInfo = new System.Windows.Forms.GroupBox();
-            this.lblSalir = new System.Windows.Forms.Label();
+            this.lineaEmail = new System.Windows.Forms.Panel();
             this.lblBienvenida = new System.Windows.Forms.Label();
-            this.pbxBordeEmail = new System.Windows.Forms.PictureBox();
+            this.lblSalir = new System.Windows.Forms.Label();
             this.pbxUsuario = new System.Windows.Forms.PictureBox();
+            this.lineaContra = new System.Windows.Forms.Panel();
             this.gbxInfo.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxBordeEmail)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).BeginInit();
             this.SuspendLayout();
             // 
@@ -50,45 +49,40 @@
             this.txtEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
             this.txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtEmail.Location = new System.Drawing.Point(34, 136);
+            this.txtEmail.ForeColor = System.Drawing.Color.Gray;
+            this.txtEmail.Location = new System.Drawing.Point(33, 140);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(323, 32);
-            this.txtEmail.TabIndex = 1;
+            this.txtEmail.TabIndex = 2;
+            this.txtEmail.Text = "Email";
+            this.txtEmail.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txtEmail.TextChanged += new System.EventHandler(this.txtEmail_TextChanged);
+            this.txtEmail.Enter += new System.EventHandler(this.txtEmail_Enter);
+            this.txtEmail.Leave += new System.EventHandler(this.txtEmail_Leave);
             // 
             // txtContraseña
             // 
             this.txtContraseña.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
             this.txtContraseña.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtContraseña.Location = new System.Drawing.Point(33, 234);
+            this.txtContraseña.ForeColor = System.Drawing.Color.Gray;
+            this.txtContraseña.Location = new System.Drawing.Point(33, 230);
             this.txtContraseña.Name = "txtContraseña";
-            this.txtContraseña.PasswordChar = '*';
-            this.txtContraseña.Size = new System.Drawing.Size(323, 32);
-            this.txtContraseña.TabIndex = 2;
-            this.txtContraseña.UseSystemPasswordChar = true;
+            this.txtContraseña.Size = new System.Drawing.Size(322, 32);
+            this.txtContraseña.TabIndex = 3;
+            this.txtContraseña.Text = "Contraseña";
+            this.txtContraseña.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txtContraseña.TextChanged += new System.EventHandler(this.txtContraseña_TextChanged);
+            this.txtContraseña.Enter += new System.EventHandler(this.txtContraseña_Enter);
             this.txtContraseña.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtContraseña_KeyPress);
-            // 
-            // lblEmail
-            // 
-            this.lblEmail.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.lblEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lblEmail.Location = new System.Drawing.Point(94, 103);
-            this.lblEmail.Name = "lblEmail";
-            this.lblEmail.Size = new System.Drawing.Size(220, 31);
-            this.lblEmail.TabIndex = 3;
-            this.lblEmail.Text = "Email";
-            this.lblEmail.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblEmail.Click += new System.EventHandler(this.lblEmail_Click);
+            this.txtContraseña.Leave += new System.EventHandler(this.txtContraseña_Leave);
             // 
             // lblContraseña
             // 
             this.lblContraseña.BackColor = System.Drawing.Color.Transparent;
             this.lblContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblContraseña.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lblContraseña.Location = new System.Drawing.Point(104, 181);
+            this.lblContraseña.Location = new System.Drawing.Point(64, 63);
             this.lblContraseña.Name = "lblContraseña";
             this.lblContraseña.Size = new System.Drawing.Size(269, 31);
             this.lblContraseña.TabIndex = 4;
@@ -97,17 +91,17 @@
             // 
             // btnIniciar
             // 
-            this.btnIniciar.BackColor = System.Drawing.Color.MistyRose;
+            this.btnIniciar.BackColor = System.Drawing.Color.SteelBlue;
             this.btnIniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnIniciar.FlatAppearance.BorderSize = 0;
             this.btnIniciar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DarkGray;
             this.btnIniciar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnIniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnIniciar.ForeColor = System.Drawing.Color.Black;
-            this.btnIniciar.Location = new System.Drawing.Point(113, 328);
+            this.btnIniciar.Location = new System.Drawing.Point(88, 309);
             this.btnIniciar.Name = "btnIniciar";
             this.btnIniciar.Size = new System.Drawing.Size(220, 33);
-            this.btnIniciar.TabIndex = 5;
+            this.btnIniciar.TabIndex = 4;
             this.btnIniciar.Text = "Iniciar Sesion";
             this.btnIniciar.UseVisualStyleBackColor = false;
             this.btnIniciar.Click += new System.EventHandler(this.btnIniciar_Click);
@@ -127,12 +121,12 @@
             // gbxInfo
             // 
             this.gbxInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
-            this.gbxInfo.Controls.Add(this.pbxBordeEmail);
+            this.gbxInfo.Controls.Add(this.lineaContra);
+            this.gbxInfo.Controls.Add(this.lineaEmail);
             this.gbxInfo.Controls.Add(this.lblBienvenida);
             this.gbxInfo.Controls.Add(this.lblSalir);
             this.gbxInfo.Controls.Add(this.txtContraseña);
             this.gbxInfo.Controls.Add(this.lblContraseña);
-            this.gbxInfo.Controls.Add(this.lblEmail);
             this.gbxInfo.Controls.Add(this.txtEmail);
             this.gbxInfo.Controls.Add(this.btnIniciar);
             this.gbxInfo.Controls.Add(this.lblRecuperar);
@@ -142,6 +136,25 @@
             this.gbxInfo.TabIndex = 7;
             this.gbxInfo.TabStop = false;
             this.gbxInfo.Enter += new System.EventHandler(this.gbxImg_Enter);
+            // 
+            // lineaEmail
+            // 
+            this.lineaEmail.BackColor = System.Drawing.Color.Black;
+            this.lineaEmail.Location = new System.Drawing.Point(33, 170);
+            this.lineaEmail.Name = "lineaEmail";
+            this.lineaEmail.Size = new System.Drawing.Size(323, 2);
+            this.lineaEmail.TabIndex = 10;
+            // 
+            // lblBienvenida
+            // 
+            this.lblBienvenida.AutoSize = true;
+            this.lblBienvenida.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblBienvenida.Location = new System.Drawing.Point(22, 63);
+            this.lblBienvenida.Name = "lblBienvenida";
+            this.lblBienvenida.Size = new System.Drawing.Size(351, 37);
+            this.lblBienvenida.TabIndex = 1;
+            this.lblBienvenida.Text = "¡Bienvenido de nuevo!";
+            this.lblBienvenida.Click += new System.EventHandler(this.lblBienvenida_Click);
             // 
             // lblSalir
             // 
@@ -157,27 +170,6 @@
             this.lblSalir.MouseEnter += new System.EventHandler(this.lblSalir_MouseEnter);
             this.lblSalir.MouseLeave += new System.EventHandler(this.lblSalir_MouseLeave);
             // 
-            // lblBienvenida
-            // 
-            this.lblBienvenida.AutoSize = true;
-            this.lblBienvenida.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBienvenida.Location = new System.Drawing.Point(26, 66);
-            this.lblBienvenida.Name = "lblBienvenida";
-            this.lblBienvenida.Size = new System.Drawing.Size(330, 37);
-            this.lblBienvenida.TabIndex = 8;
-            this.lblBienvenida.Text = "¡Bienvenido de nuevo!";
-            this.lblBienvenida.Click += new System.EventHandler(this.lblBienvenida_Click);
-            // 
-            // pbxBordeEmail
-            // 
-            this.pbxBordeEmail.Image = global::Formulario1.Properties.Resources.borde_normal;
-            this.pbxBordeEmail.Location = new System.Drawing.Point(33, 136);
-            this.pbxBordeEmail.Name = "pbxBordeEmail";
-            this.pbxBordeEmail.Size = new System.Drawing.Size(323, 39);
-            this.pbxBordeEmail.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbxBordeEmail.TabIndex = 9;
-            this.pbxBordeEmail.TabStop = false;
-            // 
             // pbxUsuario
             // 
             this.pbxUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
@@ -191,6 +183,14 @@
             this.pbxUsuario.TabIndex = 0;
             this.pbxUsuario.TabStop = false;
             this.pbxUsuario.Click += new System.EventHandler(this.pbxUsuario_Click);
+            // 
+            // lineaContra
+            // 
+            this.lineaContra.BackColor = System.Drawing.Color.Black;
+            this.lineaContra.Location = new System.Drawing.Point(33, 263);
+            this.lineaContra.Name = "lineaContra";
+            this.lineaContra.Size = new System.Drawing.Size(323, 2);
+            this.lineaContra.TabIndex = 11;
             // 
             // frmLogin
             // 
@@ -206,10 +206,10 @@
             this.Name = "frmLogin";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Login";
+            this.Activated += new System.EventHandler(this.frmLogin_Activated);
             this.Load += new System.EventHandler(this.frmLogin_Load);
             this.gbxInfo.ResumeLayout(false);
             this.gbxInfo.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxBordeEmail)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).EndInit();
             this.ResumeLayout(false);
 
@@ -220,14 +220,14 @@
         private System.Windows.Forms.PictureBox pbxUsuario;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.TextBox txtContraseña;
-        private System.Windows.Forms.Label lblEmail;
         private System.Windows.Forms.Label lblContraseña;
         private System.Windows.Forms.Button btnIniciar;
         private System.Windows.Forms.LinkLabel lblRecuperar;
         private System.Windows.Forms.GroupBox gbxInfo;
         private System.Windows.Forms.Label lblSalir;
         private System.Windows.Forms.Label lblBienvenida;
-        private System.Windows.Forms.PictureBox pbxBordeEmail;
+        private System.Windows.Forms.Panel lineaEmail;
+        private System.Windows.Forms.Panel lineaContra;
     }
 }
 

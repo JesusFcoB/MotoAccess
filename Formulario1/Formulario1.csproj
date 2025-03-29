@@ -98,5 +98,8 @@
   <ItemGroup>
     <None Include="Resources\borde-normal.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\borde-normal1.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

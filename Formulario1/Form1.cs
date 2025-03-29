@@ -21,11 +21,10 @@ namespace Formulario1
             List<TextBox> listTextBox = new List<TextBox>();
             listTextBox.Add(txtEmail);
             listTextBox.Add(txtContraseña);
-            List<Label> listLabel = new List<Label>();
-            listLabel.Add(lblEmail);
-            listLabel.Add(lblContraseña);
             object[] imagenes = { pbxUsuario };
-            login = new Login(listTextBox, listLabel, imagenes);
+            login = new Login(listTextBox, imagenes);
+            txtContraseña.Font = new Font("Microsoft Sans Serif", 16);
+
         }
 
         private void grbDatos_Enter(object sender, EventArgs e)
@@ -38,22 +37,20 @@ namespace Formulario1
 
         }
 
-        private void lblEmail_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void txtContraseña_TextChanged(object sender, EventArgs e)
         {
-            if (txtContraseña.Text.Equals(""))
+            if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals(string.Empty))
             {
-                lblContraseña.ForeColor = Color.LightSlateGray;
-            }     
-            else  
-            {     
-                lblContraseña.ForeColor = Color.DarkGreen;
-                lblContraseña.Font = new Font("Microsoft Sans Serif", 20);
-                lblContraseña.Text = "Contraseña";
+                txtContraseña.ForeColor = Color.Gray;
+                lineaContra.BackColor = Color.Black;
+
+            } else if (txtContraseña.Text.Equals("La contraseña es requerida")) {
+                lineaContra.BackColor = Color.Red;
+            }
+            else
+            {
+                txtContraseña.ForeColor = Color.DarkGreen;
+                lineaContra.BackColor = Color.DarkGreen;
             }
 
         }
@@ -70,15 +67,22 @@ namespace Formulario1
 
         private void txtEmail_TextChanged(object sender, EventArgs e)
         {
-            if (txtEmail.Text.Equals(""))
+            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals(string.Empty))
             {
-                lblEmail.ForeColor = Color.LightSlateGray;
+                txtEmail.ForeColor = Color.Gray;
+                lineaEmail.BackColor = Color.Black;
+
             }
-            else
+            else if (!login.textBoxEvent.comprobarFormatoEmail(txtEmail.Text))
             {
-                lblEmail.ForeColor = Color.DarkGreen;
-                lblEmail.Font = new Font("Microsoft Sans Serif", 20);
-                lblEmail.Text = "Email";
+                txtEmail.ForeColor = Color.Red;
+                txtEmail.Font = new Font("Microsoft Sans Serif", 16);
+                lineaEmail.BackColor = Color.Red;
+            }
+            else { 
+                txtEmail.ForeColor = Color.DarkGreen;
+                txtEmail.Font = new Font("Microsoft Sans Serif", 16);
+                lineaEmail.BackColor = Color.DarkGreen;            
             }
         }
 
@@ -119,6 +123,49 @@ namespace Formulario1
         private void lblBienvenida_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void txtEmail_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txtEmail.Text)) {
+                txtEmail.Text = "Email";
+                txtEmail.ForeColor = Color.Gray;
+            }
+        }
+
+        private void txtEmail_Enter(object sender, EventArgs e)
+        {
+            txtEmail.SelectionStart = txtEmail.Text.Length;
+            txtEmail.SelectionLength = 0;
+            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals("El email no es valido")) {
+                txtEmail.Text = "";
+            }
+        }
+
+        private void frmLogin_Activated(object sender, EventArgs e)
+        {
+            this.ActiveControl = null;
+        }
+
+        private void txtContraseña_Enter(object sender, EventArgs e)
+        {
+            txtContraseña.SelectionStart = txtContraseña.Text.Length;
+            txtContraseña.SelectionLength = 0;
+            if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals("La contraseña es requerida")) {
+                txtContraseña.Text = "";
+                txtContraseña.UseSystemPasswordChar = true;
+            }
+        }
+
+        private void txtContraseña_Leave(object sender, EventArgs e)
+        {
+            if (txtContraseña.Text.Equals(""))
+            {
+                txtContraseña.UseSystemPasswordChar = false;
+                txtContraseña.Text = "Contraseña";
+                txtContraseña.ForeColor = Color.Gray;
+                lineaContra.ForeColor = Color.Black;
+            }
         }
     }
 }
