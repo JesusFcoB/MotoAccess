@@ -13,7 +13,7 @@ namespace Formulario1
 {
     public partial class frmLogin : Form
     {
-        private Login login;
+        private Logica.Login login;
         public frmLogin()
         {
             InitializeComponent();
@@ -22,8 +22,9 @@ namespace Formulario1
             listTextBox.Add(txtEmail);
             listTextBox.Add(txtContraseña);
             object[] imagenes = { pbxUsuario };
-            login = new Login(listTextBox, imagenes);
+            login = new Logica.Login(listTextBox, imagenes);
             txtContraseña.Font = new Font("Microsoft Sans Serif", 16);
+            txtEmail.Font = new Font("Microsoft Sans Serif", 16);
 
         }
 
