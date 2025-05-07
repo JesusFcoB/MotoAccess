@@ -28,6 +28,7 @@ namespace Logica
                 listTextBox[1].Font = new Font("Microsoft Sans Serif", 16);
                 listTextBox[1].Text = "La contraseña es requerida";
                 listTextBox[1].ForeColor = Color.Red;
+                
             }
             if (listTextBox[0].Text.Equals(""))
             {

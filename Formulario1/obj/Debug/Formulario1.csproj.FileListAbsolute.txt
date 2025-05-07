@@ -11,3 +11,4 @@ C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Logica.dll
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\Logica.pdb
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formular.1075526A.Up2Date
+C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.Registrar.resources

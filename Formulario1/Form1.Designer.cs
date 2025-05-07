@@ -34,12 +34,12 @@
             this.btnIniciar = new System.Windows.Forms.Button();
             this.lblRecuperar = new System.Windows.Forms.LinkLabel();
             this.gbxInfo = new System.Windows.Forms.GroupBox();
+            this.lblRegistrarse = new System.Windows.Forms.LinkLabel();
             this.lineaContra = new System.Windows.Forms.Panel();
             this.lineaEmail = new System.Windows.Forms.Panel();
             this.lblBienvenida = new System.Windows.Forms.Label();
             this.lblSalir = new System.Windows.Forms.Label();
             this.pbxUsuario = new System.Windows.Forms.PictureBox();
-            this.lblRegistrarse = new System.Windows.Forms.LinkLabel();
             this.gbxInfo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).BeginInit();
             this.SuspendLayout();
@@ -139,6 +139,18 @@
             this.gbxInfo.TabStop = false;
             this.gbxInfo.Enter += new System.EventHandler(this.gbxImg_Enter);
             // 
+            // lblRegistrarse
+            // 
+            this.lblRegistrarse.AutoSize = true;
+            this.lblRegistrarse.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRegistrarse.Location = new System.Drawing.Point(271, 383);
+            this.lblRegistrarse.Name = "lblRegistrarse";
+            this.lblRegistrarse.Size = new System.Drawing.Size(84, 18);
+            this.lblRegistrarse.TabIndex = 12;
+            this.lblRegistrarse.TabStop = true;
+            this.lblRegistrarse.Text = "Registrarse";
+            this.lblRegistrarse.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lblRegistrarse_LinkClicked);
+            // 
             // lineaContra
             // 
             this.lineaContra.BackColor = System.Drawing.Color.Black;
@@ -193,17 +205,6 @@
             this.pbxUsuario.TabIndex = 0;
             this.pbxUsuario.TabStop = false;
             this.pbxUsuario.Click += new System.EventHandler(this.pbxUsuario_Click);
-            // 
-            // lblRegistrarse
-            // 
-            this.lblRegistrarse.AutoSize = true;
-            this.lblRegistrarse.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRegistrarse.Location = new System.Drawing.Point(271, 383);
-            this.lblRegistrarse.Name = "lblRegistrarse";
-            this.lblRegistrarse.Size = new System.Drawing.Size(84, 18);
-            this.lblRegistrarse.TabIndex = 12;
-            this.lblRegistrarse.TabStop = true;
-            this.lblRegistrarse.Text = "Registrarse";
             // 
             // frmLogin
             // 

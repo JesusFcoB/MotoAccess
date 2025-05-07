@@ -168,5 +168,13 @@ namespace Formulario1
                 lineaContra.ForeColor = Color.Black;
             }
         }
+
+        private void lblRegistrarse_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Registrar registrar = new Registrar();
+            registrar.Show();
+            this.Hide();
+
+        }
     }
 }
