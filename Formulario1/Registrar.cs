@@ -14,11 +14,18 @@ namespace Formulario1
     public partial class Registrar : Form
     {
         private Logica.Registrar registrar;
+        List<TextBox> listTextBox;
+        List<Panel> listPanel;
+
         public Registrar()
         {
             InitializeComponent();
-
-            List<TextBox> listTextBox = new List<TextBox>();
+            listTextBox = new List<TextBox>();
+            listPanel = new List<Panel>();
+            listPanel.Add(lineaNombre);
+            listPanel.Add(lineaCorreo);
+            listPanel.Add(lineaContraseña);
+            listPanel.Add(lineaVerificar);
             listTextBox.Add(txtNombre);
             listTextBox.Add(txtCorreo);
             listTextBox.Add(txtContraseña);
@@ -42,7 +49,7 @@ namespace Formulario1
                 lineaContraseña.BackColor = Color.Black;
 
             }
-            else if (txtContraseña.Text.Equals("La contraseña es requerida"))
+            else if (txtContraseña.Text.Equals("Contraseña invalida"))
             {
                 lineaContraseña.BackColor = Color.Red;
             }
@@ -98,7 +105,7 @@ namespace Formulario1
                 lineaCorreo.BackColor = Color.Black;
 
             }
-            else if (!registrar.textBoxEvent.comprobarFormatoEmail(txtCorreo.Text))
+            else if (!registrar.libraries.textBoxEvent.comprobarFormatoEmail(txtCorreo.Text) || txtCorreo.Text.Equals("El correo ya esta registrado"))
             {
                 txtCorreo.ForeColor = Color.Red;
                 txtCorreo.Font = new Font("Microsoft Sans Serif", 16);
@@ -120,7 +127,7 @@ namespace Formulario1
                 lineaVerificar.BackColor = Color.Black;
 
             }
-            else if (txtVerificar.Text.Equals("La contraseña es requerida") || !txtContraseña.Text.Equals(txtVerificar.Text))
+            else if (txtVerificar.Text.Equals("Verificacion invalida") || !txtContraseña.Text.Equals(txtVerificar.Text))
             {
                 txtVerificar.ForeColor = Color.Red;
                 lineaVerificar.BackColor = Color.Red;
@@ -134,7 +141,7 @@ namespace Formulario1
 
         private void txtContraseña_KeyPress(object sender, KeyPressEventArgs e)
         {
-            registrar.textBoxEvent.textKeyPress(e);
+            registrar.libraries.textBoxEvent.textKeyPress(e);
         }
 
         private void txtNombre_MouseEnter(object sender, EventArgs e)
@@ -171,7 +178,8 @@ namespace Formulario1
         {
             txtCorreo.SelectionStart = txtCorreo.Text.Length;
             txtCorreo.SelectionLength = 0;
-            if (txtCorreo.Text.Equals("Correo electronico") || txtCorreo.Text.Equals("Correo invalido"))
+            if (txtCorreo.Text.Equals("Correo electronico") || txtCorreo.Text.Equals("Correo invalido")
+                                            || txtCorreo.Text.Equals("El correo ya esta registrado"))
             {
                 txtCorreo.Text = "";
             }
@@ -194,6 +202,7 @@ namespace Formulario1
             if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals("Contraseña invalida"))
             {
                 txtContraseña.Text = "";
+                txtContraseña.UseSystemPasswordChar = true;
             }
         }
 
@@ -201,9 +210,11 @@ namespace Formulario1
         {
             if (txtContraseña.Text.Equals(""))
             {
+                txtContraseña.UseSystemPasswordChar = false;
                 txtContraseña.Text = "Contraseña";
                 txtContraseña.ForeColor = Color.Gray;
                 lineaContraseña.ForeColor = Color.Black;
+
             }
         }
 
@@ -211,9 +222,10 @@ namespace Formulario1
         {
             txtVerificar.SelectionStart = txtVerificar.Text.Length;
             txtVerificar.SelectionLength = 0;
-            if (txtVerificar.Text.Equals("Verificar contraseña") || txtVerificar.Text.Equals("Contraseña invalida"))
+            if (txtVerificar.Text.Equals("Verificar contraseña") || txtVerificar.Text.Equals("Verificacion invalida"))
             {
                 txtVerificar.Text = "";
+                txtVerificar.UseSystemPasswordChar = true;
             }
         }
 
@@ -221,6 +233,7 @@ namespace Formulario1
         {
             if (txtVerificar.Text.Equals(""))
             {
+                txtVerificar.UseSystemPasswordChar = false;
                 txtVerificar.Text = "Verificar contraseña";
                 txtVerificar.ForeColor = Color.Gray;
                 lineaVerificar.ForeColor = Color.Black;
@@ -229,6 +242,32 @@ namespace Formulario1
 
         private void lblBienvenida_Click(object sender, EventArgs e)
         {
+
+        }
+
+        private void btnIniciar_Click(object sender, EventArgs e)
+        {
+            if (registrar.verificar(listTextBox) == 0)
+            {
+                if (!registrar.existeCorreo(listTextBox[1].Text))
+                {
+                    registrar.save(listTextBox);
+                    restablecer();
+                }
+                else {
+                    txtCorreo.Text = "Correo no encontrado";
+                }
+            }
+
+        }
+
+        public void restablecer() {
+            txtNombre.Text = "Nombre completo";
+            txtCorreo.Text = "Correo electronico";
+            txtContraseña.UseSystemPasswordChar = false;
+            txtContraseña.Text = "Contraseña";
+            txtVerificar.UseSystemPasswordChar = false;
+            txtVerificar.Text = "Verificar contraseña";
 
         }
     }

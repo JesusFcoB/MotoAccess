@@ -14,11 +14,11 @@ namespace Formulario1
     public partial class frmLogin : Form
     {
         private Logica.Login login;
+        List<TextBox> listTextBox;
         public frmLogin()
         {
             InitializeComponent();
-
-            List<TextBox> listTextBox = new List<TextBox>();
+            listTextBox = new List<TextBox>();
             listTextBox.Add(txtEmail);
             listTextBox.Add(txtContraseña);
             object[] imagenes = { pbxUsuario };
@@ -45,8 +45,9 @@ namespace Formulario1
                 txtContraseña.ForeColor = Color.Gray;
                 lineaContra.BackColor = Color.Black;
 
-            } else if (txtContraseña.Text.Equals("La contraseña es requerida")) {
+            } else if (txtContraseña.Text.Equals("La contraseña es requerida") || txtContraseña.Text.Equals("Contraseña incorrecta")) {
                 lineaContra.BackColor = Color.Red;
+                txtContraseña.ForeColor = Color.Red;
             }
             else
             {
@@ -63,7 +64,9 @@ namespace Formulario1
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
-            login.iniciarSesion();
+            if (login.iniciarSesion()) {
+                login.entrar(listTextBox);
+            }
         }
 
         private void txtEmail_TextChanged(object sender, EventArgs e)
@@ -74,7 +77,7 @@ namespace Formulario1
                 lineaEmail.BackColor = Color.Black;
 
             }
-            else if (!login.textBoxEvent.comprobarFormatoEmail(txtEmail.Text))
+            else if (!login.libraries.textBoxEvent.comprobarFormatoEmail(txtEmail.Text) || txtEmail.Text.Equals("Correo no encontrado"))
             {
                 txtEmail.ForeColor = Color.Red;
                 txtEmail.Font = new Font("Microsoft Sans Serif", 16);
@@ -89,12 +92,11 @@ namespace Formulario1
 
         private void pbxUsuario_Click(object sender, EventArgs e)
         {
-            login.uploadImage.cargarImagen(pbxUsuario);
         }
 
         private void txtContraseña_KeyPress(object sender, KeyPressEventArgs e)
         {
-            login.textBoxEvent.textKeyPress(e);
+            login.libraries.textBoxEvent.textKeyPress(e);
         }
 
         private void gbxImg_Enter(object sender, EventArgs e)
@@ -138,7 +140,7 @@ namespace Formulario1
         {
             txtEmail.SelectionStart = txtEmail.Text.Length;
             txtEmail.SelectionLength = 0;
-            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals("El email no es valido")) {
+            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals("El email no es valido") || txtEmail.Text.Equals("Correo no encontrado")) {
                 txtEmail.Text = "";
             }
         }
@@ -152,7 +154,8 @@ namespace Formulario1
         {
             txtContraseña.SelectionStart = txtContraseña.Text.Length;
             txtContraseña.SelectionLength = 0;
-            if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals("La contraseña es requerida")) {
+            if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals("La contraseña es requerida") 
+                                                    || txtContraseña.Text.Equals("Contraseña incorrecta")) {
                 txtContraseña.Text = "";
                 txtContraseña.UseSystemPasswordChar = true;
             }
@@ -175,6 +178,11 @@ namespace Formulario1
             registrar.Show();
             this.Hide();
 
+        }
+
+        private void lblSalir_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }

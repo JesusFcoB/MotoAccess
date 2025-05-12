@@ -1,0 +1,15 @@
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\Data.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\Data.pdb
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\linq2db.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\linq2db.xml
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\obj\Debug\Data.csproj.Up2Date
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\obj\Debug\Data.dll
+C:\Users\thinkpad e580\source\repos\Formulario1\Data\obj\Debug\Data.pdb

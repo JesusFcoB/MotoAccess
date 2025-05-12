@@ -32,7 +32,6 @@
             this.txtContraseña = new System.Windows.Forms.TextBox();
             this.lblContraseña = new System.Windows.Forms.Label();
             this.btnIniciar = new System.Windows.Forms.Button();
-            this.lblRecuperar = new System.Windows.Forms.LinkLabel();
             this.gbxInfo = new System.Windows.Forms.GroupBox();
             this.lblRegistrarse = new System.Windows.Forms.LinkLabel();
             this.lineaContra = new System.Windows.Forms.Panel();
@@ -40,6 +39,7 @@
             this.lblBienvenida = new System.Windows.Forms.Label();
             this.lblSalir = new System.Windows.Forms.Label();
             this.pbxUsuario = new System.Windows.Forms.PictureBox();
+            this.label1 = new System.Windows.Forms.Label();
             this.gbxInfo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).BeginInit();
             this.SuspendLayout();
@@ -107,21 +107,10 @@
             this.btnIniciar.UseVisualStyleBackColor = false;
             this.btnIniciar.Click += new System.EventHandler(this.btnIniciar_Click);
             // 
-            // lblRecuperar
-            // 
-            this.lblRecuperar.AutoSize = true;
-            this.lblRecuperar.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRecuperar.Location = new System.Drawing.Point(30, 383);
-            this.lblRecuperar.Name = "lblRecuperar";
-            this.lblRecuperar.Size = new System.Drawing.Size(171, 18);
-            this.lblRecuperar.TabIndex = 6;
-            this.lblRecuperar.TabStop = true;
-            this.lblRecuperar.Text = "Olvidaste tu contraseña?";
-            this.lblRecuperar.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
-            // 
             // gbxInfo
             // 
             this.gbxInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
+            this.gbxInfo.Controls.Add(this.label1);
             this.gbxInfo.Controls.Add(this.lblRegistrarse);
             this.gbxInfo.Controls.Add(this.lineaContra);
             this.gbxInfo.Controls.Add(this.lineaEmail);
@@ -131,7 +120,6 @@
             this.gbxInfo.Controls.Add(this.lblContraseña);
             this.gbxInfo.Controls.Add(this.txtEmail);
             this.gbxInfo.Controls.Add(this.btnIniciar);
-            this.gbxInfo.Controls.Add(this.lblRecuperar);
             this.gbxInfo.Location = new System.Drawing.Point(399, -14);
             this.gbxInfo.Name = "gbxInfo";
             this.gbxInfo.Size = new System.Drawing.Size(386, 476);
@@ -143,7 +131,7 @@
             // 
             this.lblRegistrarse.AutoSize = true;
             this.lblRegistrarse.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRegistrarse.Location = new System.Drawing.Point(271, 383);
+            this.lblRegistrarse.Location = new System.Drawing.Point(156, 397);
             this.lblRegistrarse.Name = "lblRegistrarse";
             this.lblRegistrarse.Size = new System.Drawing.Size(84, 18);
             this.lblRegistrarse.TabIndex = 12;
@@ -188,6 +176,7 @@
             this.lblSalir.Size = new System.Drawing.Size(33, 31);
             this.lblSalir.TabIndex = 7;
             this.lblSalir.Text = "X";
+            this.lblSalir.Click += new System.EventHandler(this.lblSalir_Click);
             this.lblSalir.MouseClick += new System.Windows.Forms.MouseEventHandler(this.lblSalir_MouseClick);
             this.lblSalir.MouseEnter += new System.EventHandler(this.lblSalir_MouseEnter);
             this.lblSalir.MouseLeave += new System.EventHandler(this.lblSalir_MouseLeave);
@@ -205,6 +194,16 @@
             this.pbxUsuario.TabIndex = 0;
             this.pbxUsuario.TabStop = false;
             this.pbxUsuario.Click += new System.EventHandler(this.pbxUsuario_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(113, 377);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(169, 20);
+            this.label1.TabIndex = 21;
+            this.label1.Text = "No tienes una cuenta?";
             // 
             // frmLogin
             // 
@@ -236,13 +235,13 @@
         private System.Windows.Forms.TextBox txtContraseña;
         private System.Windows.Forms.Label lblContraseña;
         private System.Windows.Forms.Button btnIniciar;
-        private System.Windows.Forms.LinkLabel lblRecuperar;
         private System.Windows.Forms.GroupBox gbxInfo;
         private System.Windows.Forms.Label lblSalir;
         private System.Windows.Forms.Label lblBienvenida;
         private System.Windows.Forms.Panel lineaEmail;
         private System.Windows.Forms.Panel lineaContra;
         private System.Windows.Forms.LinkLabel lblRegistrarse;
+        private System.Windows.Forms.Label label1;
     }
 }
 
