@@ -11,7 +11,7 @@ namespace Data
 {
     public class Conexion : DataConnection
     {
-        public Conexion() : base("motos") { }
+        public Conexion() : base("Jesus") { }
 
         public ITable<Usuario> _Usuario { get { return this.GetTable<Usuario>(); } }
     }

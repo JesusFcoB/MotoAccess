@@ -30,3 +30,40 @@ C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\BCrypt.Net
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\System.Memory.xml
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\System.Numerics.Vectors.xml
 C:\Users\thinkpad e580\source\repos\Formulario1\Formulario1\bin\Debug\System.Buffers.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.exe
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Data.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\linq2db.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Logica.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Buffers.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Memory.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Data.pdb
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Logica.pdb
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\linq2db.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Buffers.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Memory.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.frmLogin.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.FormMenu.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Login.FormVentanaUsuarios.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.Properties.Resources.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.Registrar.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.exe
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.pdb
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.exe.config
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Formulario1.pdb
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formular.1075526A.Up2Date
+C:\Users\USER\source\repos\Formulario1\Formulario1\obj\Debug\Formulario1.Utilidades.resources
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\USER\source\repos\Formulario1\Formulario1\bin\Debug\Newtonsoft.Json.xml

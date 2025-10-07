@@ -7,7 +7,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Data;
 using Logica;
+using Formulario1;
 
 namespace Formulario1
 {
@@ -64,8 +66,16 @@ namespace Formulario1
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
-            if (login.iniciarSesion()) {
-                login.entrar(listTextBox);
+            if (login.iniciarSesion())
+            {
+                Usuario usuario = login.entrar(listTextBox);
+                if (usuario != null)
+                {
+                    MessageBox.Show($"Bienvenido {usuario.nombre}", "Sesion iniciada");
+                    FormMenu formMenu = new FormMenu(usuario);
+                    formMenu.Show();
+                    this.Hide(); // Oculta el login
+                }
             }
         }
 
@@ -96,7 +106,7 @@ namespace Formulario1
 
         private void txtContraseña_KeyPress(object sender, KeyPressEventArgs e)
         {
-            login.libraries.textBoxEvent.textKeyPress(e);
+            login.libraries.textBoxEvent.passwordKeyPress(e);
         }
 
         private void gbxImg_Enter(object sender, EventArgs e)
@@ -183,6 +193,7 @@ namespace Formulario1
         private void lblSalir_Click(object sender, EventArgs e)
         {
             Application.Exit();
+            this.Close();
         }
     }
 }

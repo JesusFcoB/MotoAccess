@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace Formulario1
 {
-    internal static class Login
+    public static class Login
     {
         /// <summary>
         /// Punto de entrada principal para la aplicación.

@@ -13,9 +13,9 @@ using Logica.Library;
 
 namespace Logica
 {
-    public class Login : Conexion
+    public class Login : Libraries
     {
-
+        private Logica.Login login;
         private List<TextBox> listTextBox;
         private PictureBox image;
         public Libraries libraries;
@@ -55,26 +55,29 @@ namespace Logica
             return continuar;
         }
 
-        public void entrar(List<TextBox> listTxt) {
+        public Usuario entrar(List<TextBox> listTxt)
+        {
+            string emailInput = listTxt[0].Text.Trim().ToLower();
+            string passwordInput = listTxt[1].Text;
 
-            Usuario usuario = _Usuario.FirstOrDefault(u => u.email.Equals(listTxt[0].Text));
+            Usuario usuario = _Usuario.FirstOrDefault(u => u.email.ToLower() == emailInput);
+
             if (usuario == null)
             {
                 listTxt[0].Text = "Correo no encontrado";
+                return null;
             }
-            else {
 
-                if (BCrypt.Net.BCrypt.Verify(listTxt[1].Text, usuario.contraseña))
-                {
-                    // aqui quitas lo de abajo y abres la nueva ventana ya con la sesion iniciada, pasas el usuario por parametro o algo asi
-                    MessageBox.Show($"Bienvenido {usuario.nombre}", "Sesion iniciada");
-                }
-                else {
-                    listTxt[1].UseSystemPasswordChar = false;
-                    listTxt[1].Text = "Contraseña incorrecta";
-                }
+            if (usuario.contraseña == passwordInput)
+            {
+                return usuario;
             }
-            
+            else
+            {
+                listTxt[1].UseSystemPasswordChar = false;
+                listTxt[1].Text = "Contraseña incorrecta";
+                return null;
+            }
         }
     }
 }

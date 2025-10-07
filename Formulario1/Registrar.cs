@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Logica;
@@ -37,6 +38,14 @@ namespace Formulario1
             txtVerificar.Font = new Font("Microsoft Sans Serif", 16);
         }
 
+        private bool EsNombreValido(string nombre)
+        {
+            // Elimina los espacios al inicio y al final
+            nombre = nombre.Trim();
+
+            // Regex para validar una o dos palabras separadas por un solo espacio
+            return Regex.IsMatch(nombre, @"^([A-Za-zÁÉÍÓÚáéíóúÑñ]+(?: [A-Za-zÁÉÍÓÚáéíóúÑñ]+)*)$");
+        }
         private void Registrar_Load(object sender, EventArgs e)
         {
         }
@@ -72,6 +81,7 @@ namespace Formulario1
 
         private void txtNombre_TextChanged(object sender, EventArgs e)
         {
+
             if (txtNombre.Text.Equals("Nombre completo") || txtNombre.Text.Equals(string.Empty))
             {
                 txtNombre.ForeColor = Color.Gray;
@@ -141,7 +151,7 @@ namespace Formulario1
 
         private void txtContraseña_KeyPress(object sender, KeyPressEventArgs e)
         {
-            registrar.libraries.textBoxEvent.textKeyPress(e);
+            registrar.libraries.textBoxEvent.passwordKeyPress(e);
         }
 
         private void txtNombre_MouseEnter(object sender, EventArgs e)
@@ -247,6 +257,26 @@ namespace Formulario1
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
+            if (!EsNombreValido(txtNombre.Text))
+            {
+                txtNombre.Text = "Nombre invalido";
+                txtNombre.ForeColor = Color.Red;
+                lineaNombre.BackColor = Color.Red;
+                return;
+            }
+            // Elimina espacios en blanco al inicio y final
+            foreach (var txt in listTextBox)
+            {
+                txt.Text = txt.Text.Trim();
+            }
+
+            // Verifica si alguno quedó vacío después del trim
+            if (listTextBox.Any(txt => string.IsNullOrWhiteSpace(txt.Text)))
+            {
+                MessageBox.Show("No se permiten campos vacíos ni compuestos solo por espacios.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             if (registrar.verificar(listTextBox) == 0)
             {
                 if (!registrar.existeCorreo(listTextBox[1].Text))
@@ -254,11 +284,15 @@ namespace Formulario1
                     registrar.save(listTextBox);
                     restablecer();
                 }
-                else {
-                    txtCorreo.Text = "Correo no encontrado";
+                else
+                {
+                    txtCorreo.Text = "El correo ya está registrado";
+                    txtCorreo.ForeColor = Color.Red;
+                    lineaCorreo.BackColor = Color.Red;
                 }
-            }
 
+
+            }
         }
 
         public void restablecer() {
@@ -269,6 +303,11 @@ namespace Formulario1
             txtVerificar.UseSystemPasswordChar = false;
             txtVerificar.Text = "Verificar contraseña";
 
+        }
+
+        private void txtNombre_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            registrar.libraries.textBoxEvent.textKeyPress(e);
         }
     }
 }

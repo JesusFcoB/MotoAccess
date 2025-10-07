@@ -210,6 +210,7 @@
             this.txtNombre.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txtNombre.TextChanged += new System.EventHandler(this.txtNombre_TextChanged);
             this.txtNombre.Enter += new System.EventHandler(this.txtNombre_Enter);
+            this.txtNombre.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtNombre_KeyPress);
             this.txtNombre.Leave += new System.EventHandler(this.txtNombre_Leave);
             this.txtNombre.MouseEnter += new System.EventHandler(this.txtNombre_MouseEnter);
             this.txtNombre.MouseLeave += new System.EventHandler(this.txtNombre_MouseLeave);
